@@ -28,8 +28,6 @@ The following DDL operations were implemented:
 
 ## Part B – Database Constraints
 
-The following constraints were implemented:
-
 | Table | Constraint | Purpose |
 |---|---|---|
 | Departments | PRIMARY KEY | Uniquely identifies each department |
@@ -67,6 +65,10 @@ The following constraints were implemented:
 | `MySQL_Assignment_1_Final.sql` | Complete SQL assignment script |
 | `MySQL_Assignment_1_Instructions.pdf` | Original university assignment instructions |
 | `Screenshots/` | SQL execution and verification evidence |
+
+## Execution Evidence
+
+The `Screenshots/` directory contains 16 screenshots documenting database creation, table structures, DDL operations, constraint implementation, and verification results.
 
 ## Tools Used
 
